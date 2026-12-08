@@ -1,2 +1,2 @@
-# LMS-login
+# lms-login
 login for LMS application
